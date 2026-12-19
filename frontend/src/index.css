@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+ body {@apply bg-sand text-ink antialiased;}
+ h1,h2 {@apply font-display tracking-tight;}
+ a,button,input,select,textarea {@apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700;}
+ button:disabled {@apply opacity-50 cursor-not-allowed;}
+}
+@layer components {
+ .shell {@apply mx-auto w-full max-w-7xl px-4 sm:px-8;}
+ .btn {@apply inline-flex items-center justify-center gap-2 rounded-lg bg-pine px-5 py-3 text-sm font-semibold text-white hover:bg-teal-800 transition;}
+ .btn-light {@apply inline-flex items-center justify-center gap-2 rounded-lg border border-pine/20 bg-white px-4 py-2.5 text-sm font-semibold text-pine hover:bg-mint transition;}
+ .field {@apply w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm;}
+ .label {@apply block text-sm font-medium mb-1.5;}
+ .panel {@apply rounded-2xl border border-black/10 bg-white p-5 sm:p-7 shadow-sm;}
+ .eyebrow {@apply text-xs uppercase tracking-[0.2em] font-semibold text-teal-800;}
+ .notice {@apply rounded-lg bg-mint p-3 text-sm text-pine;}
+ .error {@apply rounded-lg bg-red-50 p-3 text-sm text-red-800 border border-red-200;}
+}
